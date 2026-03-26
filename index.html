@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programação de Soluções</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0a2e;
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a1a4e, #2d2d7f);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            color: #00d4ff;
+        }
+
+        nav a {
+            color: #ccc;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #00d4ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(180deg, #0a0a2e, #121250);
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #00d4ff;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #aaa;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .hero button {
+            background: #00d4ff;
+            color: #0a0a2e;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .hero button:hover {
+            background: #00b8d9;
+        }
+
+        .servicos {
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .servicos h2 {
+            font-size: 2rem;
+            margin-bottom: 50px;
+            color: #00d4ff;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #1a1a4e;
+            padding: 40px 30px;
+            border-radius: 12px;
+            width: 280px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #00d4ff;
+        }
+
+        .card p {
+            color: #aaa;
+            line-height: 1.6;
+        }
+
+        .sobre {
+            padding: 80px 40px;
+            text-align: center;
+            background: #121250;
+        }
+
+        .sobre h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #00d4ff;
+        }
+
+        .sobre p {
+            color: #aaa;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .contato {
+            padding: 80px 40px;
+            text-align: center;
+        }
+
+        .contato h2 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #00d4ff;
+        }
+
+        .contato form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contato input, .contato textarea {
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid #2d2d7f;
+            background: #1a1a4e;
+            color: #fff;
+            font-size: 1rem;
+        }
+
+        .contato textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .contato button {
+            background: #00d4ff;
+            color: #0a0a2e;
+            border: none;
+            padding: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #1a1a4e;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Programacao de Solucoes</h1>
+        <nav>
+            <a href="#servicos">Servicos</a>
+            <a href="#programacoes">Programacoes</a>
+            <a href="#raspberrypi">Raspberry Pi 3</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Transformamos ideias em software</h2>
+        <p>Desenvolvemos solucoes sob medida para o seu negocio com tecnologia de ponta.</p>
+        <button onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">Fale Conosco</button>
+    </section>
+
+    <section class="servicos" id="servicos">
+        <h2>Nossos Servicos</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Desenvolvimento Web</h3>
+                <p>Sites e aplicacoes web modernas, responsivas e de alta performance.</p>
+            </div>
+            <div class="card">
+                <h3>Sistemas Sob Medida</h3>
+                <p>Software personalizado para automatizar e otimizar processos do seu negocio.</p>
+            </div>
+            <div class="card">
+                <h3>Consultoria em TI</h3>
+                <p>Analise e planejamento tecnologico para levar sua empresa ao proximo nivel.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="servicos" id="programacoes" style="background: #121250;">
+        <h2>Programacoes</h2>
+        <p style="color: #ccc; font-size: 1.3rem; margin-bottom: 40px;">Ola, bem-vindos programadores!</p>
+        <div class="cards">
+            <div class="card">
+                <img src="https://www.python.org/static/community_logos/python-logo-generic.svg" alt="Python" style="width:100%; margin-bottom:15px;">
+                <h3>Python</h3>
+                <p>Automacao, scripts, inteligencia artificial e analise de dados.</p>
+            </div>
+            <a href="https://expertise.dev" target="_blank" style="text-decoration:none;">
+            <div class="card" style="cursor:pointer;">
+                <img src="expertise.png" alt="Expertise Solutions" style="width:100%; margin-bottom:15px; border-radius:8px;">
+                <h3>Expertise Solutions</h3>
+                <p>Solucoes especializadas e consultoria em tecnologia para sua empresa.</p>
+            </div>
+            </a>
+            <a href="https://mail.google.com" target="_blank" style="text-decoration:none;">
+            <div class="card" style="cursor:pointer;">
+                <img src="https://logos-world.net/wp-content/uploads/2020/11/Gmail-Logo.png" alt="Gmail" style="width:100%; margin-bottom:15px;">
+                <h3>Gmail</h3>
+                <p>Envie e-mails e entre em contato conosco.</p>
+            </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="servicos" id="raspberrypi">
+        <h2>Raspberry Pi 3</h2>
+        <p style="color: #ccc; font-size: 1.3rem; margin-bottom: 40px;">Projetos e solucoes com Raspberry Pi 3</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Automacao</h3>
+                <p>Projetos de automacao residencial e industrial com Raspberry Pi.</p>
+            </div>
+            <div class="card">
+                <img src="https://download.logo.wine/logo/Raspberry_Pi/Raspberry_Pi-Logo.wine.png" alt="Raspberry Pi" style="width:100%; margin-bottom:15px;">
+                <h3>RPI</h3>
+                <p>Raspberry Pi: projetos, configuracao e desenvolvimento.</p>
+            </div>
+            <div class="card">
+                <h3>Servidores</h3>
+                <p>Monte seu proprio servidor web, VPN ou media center.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+        <h2>Sobre Nos</h2>
+        <p>A Programacao de Solucoes e uma empresa focada em criar software que resolve problemas reais. Trabalhamos com as melhores tecnologias do mercado para entregar resultados de qualidade aos nossos clientes.</p>
+    </section>
+
+    <section class="contato" id="contato">
+        <h2>Entre em Contato</h2>
+        <form onsubmit="alert('Mensagem enviada com sucesso!'); return false;">
+            <input type="text" placeholder="Seu nome" required>
+            <input type="email" placeholder="Seu e-mail" required>
+            <textarea placeholder="Sua mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Programacao de Solucoes. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
